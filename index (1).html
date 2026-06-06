@@ -1,0 +1,1594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Rosa Haven Foundation – Spreading Hope. Creating Smiles. Changing Lives.</title>
+<meta name="description" content="The Rosa Haven Foundation is a Kenyan non-profit CBO serving vulnerable children, widows, young mothers and youths through education, basic needs, economic empowerment and mentorship."/>
+<meta property="og:title" content="The Rosa Haven Foundation"/>
+<meta property="og:description" content="Spreading Hope. Creating Smiles. Changing Lives."/>
+<meta property="og:type" content="website"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --pink: #E91E8C;
+  --pink-light: #FF6EC7;
+  --pink-pale: #FFF0F8;
+  --blue: #1565C0;
+  --blue-light: #42A5F5;
+  --blue-pale: #EEF4FF;
+  --white: #FFFFFF;
+  --dark: #0D0D1A;
+  --gray: #6B7280;
+  --gray-light: #F8F9FA;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--dark);
+  background: var(--white);
+  overflow-x: hidden;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1rem 4%;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(233,30,140,0.1);
+  box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+}
+
+.nav-logo {
+  display: flex; align-items: center; gap: 0.75rem; text-decoration: none;
+}
+.nav-logo-circle {
+  width: 48px; height: 48px; border-radius: 50%;
+  border: 2.5px solid var(--pink);
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(135deg, var(--pink-pale), var(--blue-pale));
+  font-size: 1.4rem;
+}
+.nav-logo-text { display: flex; flex-direction: column; }
+.nav-logo-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.95rem; font-weight: 700;
+  color: var(--blue); line-height: 1.1;
+}
+.nav-logo-tagline {
+  font-size: 0.62rem; color: var(--pink); font-weight: 500;
+  letter-spacing: 0.04em; text-transform: uppercase;
+}
+
+.nav-links { display: flex; align-items: center; gap: 2rem; }
+.nav-links a {
+  text-decoration: none; font-size: 0.88rem; font-weight: 500;
+  color: var(--dark); transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--pink); }
+.nav-donate-btn {
+  background: var(--pink); color: white !important;
+  padding: 0.55rem 1.4rem; border-radius: 50px;
+  font-weight: 600 !important; font-size: 0.85rem !important;
+  transition: transform 0.2s, box-shadow 0.2s !important;
+  box-shadow: 0 4px 15px rgba(233,30,140,0.3);
+}
+.nav-donate-btn:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 6px 20px rgba(233,30,140,0.4) !important;
+}
+
+.hamburger {
+  display: none; flex-direction: column; gap: 5px;
+  cursor: pointer; padding: 4px;
+}
+.hamburger span {
+  width: 24px; height: 2px; background: var(--dark);
+  border-radius: 2px; transition: all 0.3s;
+}
+
+/* ── HERO ── */
+#hero {
+  min-height: 100vh;
+  display: flex; align-items: center;
+  position: relative; overflow: hidden;
+  padding-top: 80px;
+  background: linear-gradient(135deg, #FFF0F8 0%, #EEF4FF 50%, #FFF0F8 100%);
+}
+
+.hero-bg-shapes {
+  position: absolute; inset: 0; pointer-events: none; overflow: hidden;
+}
+.hero-shape {
+  position: absolute; border-radius: 50%;
+  filter: blur(80px); opacity: 0.35;
+}
+.hero-shape-1 {
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, var(--pink-light), transparent);
+  top: -200px; right: -100px;
+  animation: floatShape 8s ease-in-out infinite;
+}
+.hero-shape-2 {
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, var(--blue-light), transparent);
+  bottom: -150px; left: -100px;
+  animation: floatShape 10s ease-in-out infinite reverse;
+}
+.hero-shape-3 {
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, var(--pink), transparent);
+  top: 40%; left: 40%; opacity: 0.15;
+  animation: floatShape 6s ease-in-out infinite 2s;
+}
+
+@keyframes floatShape {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-30px) scale(1.05); }
+}
+
+.hero-content {
+  position: relative; z-index: 2;
+  max-width: 1200px; margin: 0 auto;
+  padding: 4rem 4%;
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 4rem; align-items: center;
+}
+
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: white; border: 1.5px solid rgba(233,30,140,0.2);
+  border-radius: 50px; padding: 0.4rem 1rem;
+  font-size: 0.78rem; font-weight: 600; color: var(--pink);
+  letter-spacing: 0.05em; text-transform: uppercase;
+  margin-bottom: 1.5rem;
+  animation: fadeInUp 0.6s ease both;
+  box-shadow: 0 2px 12px rgba(233,30,140,0.1);
+}
+.badge-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--pink);
+  animation: pulse 2s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(1.3); }
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+  font-weight: 900; line-height: 1.1;
+  color: var(--dark);
+  animation: fadeInUp 0.7s ease 0.1s both;
+  margin-bottom: 1rem;
+}
+.hero-title .accent-pink { color: var(--pink); }
+.hero-title .accent-blue { color: var(--blue); }
+
+.hero-sub {
+  font-size: 1.05rem; color: var(--gray);
+  line-height: 1.7; max-width: 480px;
+  animation: fadeInUp 0.7s ease 0.2s both;
+  margin-bottom: 2rem;
+}
+
+.hero-ctas {
+  display: flex; gap: 1rem; flex-wrap: wrap;
+  animation: fadeInUp 0.7s ease 0.3s both;
+}
+
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: linear-gradient(135deg, var(--pink), #C2185B);
+  color: white; padding: 0.85rem 2rem;
+  border-radius: 50px; text-decoration: none;
+  font-weight: 600; font-size: 0.95rem;
+  box-shadow: 0 6px 25px rgba(233,30,140,0.35);
+  transition: all 0.3s; border: none; cursor: pointer;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 35px rgba(233,30,140,0.45);
+}
+
+.btn-secondary {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  background: white; color: var(--blue);
+  padding: 0.85rem 2rem; border-radius: 50px;
+  text-decoration: none; font-weight: 600; font-size: 0.95rem;
+  border: 2px solid var(--blue);
+  transition: all 0.3s;
+}
+.btn-secondary:hover {
+  background: var(--blue); color: white;
+  transform: translateY(-2px);
+}
+
+.hero-stats {
+  display: flex; gap: 2rem; margin-top: 2.5rem;
+  animation: fadeInUp 0.7s ease 0.4s both;
+}
+.hero-stat { text-align: center; }
+.hero-stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem; font-weight: 900; color: var(--pink);
+  line-height: 1;
+}
+.hero-stat-label {
+  font-size: 0.75rem; color: var(--gray);
+  font-weight: 500; margin-top: 0.2rem;
+  text-transform: uppercase; letter-spacing: 0.05em;
+}
+
+.hero-visual {
+  position: relative; animation: fadeInUp 0.8s ease 0.3s both;
+}
+.hero-card-main {
+  background: white; border-radius: 24px;
+  padding: 2rem; box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+  position: relative; overflow: hidden;
+}
+.hero-card-main::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  background: linear-gradient(90deg, var(--pink), var(--blue));
+}
+.hero-card-logo-area {
+  display: flex; align-items: center; gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.hero-logo-big {
+  width: 70px; height: 70px; border-radius: 50%;
+  border: 3px solid var(--pink);
+  background: linear-gradient(135deg, var(--pink-pale), var(--blue-pale));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem;
+}
+.hero-card-org { }
+.hero-card-org-name {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700; font-size: 1rem; color: var(--blue);
+}
+.hero-card-org-sub {
+  font-size: 0.75rem; color: var(--pink); font-weight: 500;
+}
+
+.hero-impact-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;
+}
+.hero-impact-item {
+  background: var(--gray-light); border-radius: 12px;
+  padding: 1rem; text-align: center;
+  transition: transform 0.2s;
+}
+.hero-impact-item:hover { transform: scale(1.03); }
+.hero-impact-icon { font-size: 1.5rem; margin-bottom: 0.4rem; }
+.hero-impact-text { font-size: 0.78rem; color: var(--gray); font-weight: 500; }
+.hero-impact-bold { font-weight: 700; color: var(--dark); font-size: 0.9rem; }
+
+.hero-float-badge {
+  position: absolute;
+  background: white; border-radius: 16px;
+  padding: 0.75rem 1rem;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  font-size: 0.8rem; font-weight: 600;
+  display: flex; align-items: center; gap: 0.5rem;
+}
+.hero-float-badge-1 {
+  top: -20px; right: -20px;
+  animation: float1 4s ease-in-out infinite;
+}
+.hero-float-badge-2 {
+  bottom: -20px; left: -20px;
+  animation: float2 5s ease-in-out infinite;
+}
+@keyframes float1 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes float2 {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── MARQUEE ── */
+.marquee-section {
+  background: linear-gradient(90deg, var(--pink), var(--blue));
+  padding: 1rem 0; overflow: hidden;
+}
+.marquee-track {
+  display: flex; gap: 3rem; white-space: nowrap;
+  animation: marquee 20s linear infinite;
+}
+.marquee-item {
+  color: white; font-size: 0.85rem; font-weight: 600;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  display: flex; align-items: center; gap: 0.75rem;
+  flex-shrink: 0;
+}
+.marquee-dot { width: 6px; height: 6px; border-radius: 50%; background: rgba(255,255,255,0.5); }
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ── SECTIONS COMMON ── */
+section { padding: 6rem 4%; }
+.section-inner { max-width: 1200px; margin: 0 auto; }
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--pink);
+  background: var(--pink-pale); padding: 0.35rem 0.9rem;
+  border-radius: 50px; margin-bottom: 1rem;
+  border: 1px solid rgba(233,30,140,0.15);
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 900; line-height: 1.15;
+  color: var(--dark); margin-bottom: 1rem;
+}
+.section-title .pink { color: var(--pink); }
+.section-title .blue { color: var(--blue); }
+
+.section-desc {
+  font-size: 1rem; color: var(--gray);
+  line-height: 1.7; max-width: 560px;
+}
+
+/* ── MISSION ── */
+#mission { background: var(--dark); }
+#mission .section-tag { background: rgba(233,30,140,0.15); color: var(--pink-light); }
+#mission .section-title { color: white; }
+#mission .section-desc { color: rgba(255,255,255,0.6); }
+
+.mission-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 5rem; align-items: center; margin-top: 4rem;
+}
+
+.mission-quote {
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  color: var(--pink-light);
+  line-height: 1.4;
+  position: relative; padding-left: 2rem;
+}
+.mission-quote::before {
+  content: '"';
+  position: absolute; left: 0; top: -0.5rem;
+  font-size: 5rem; color: rgba(233,30,140,0.2);
+  font-family: 'Playfair Display', serif; line-height: 1;
+}
+
+.mission-pillars { display: flex; flex-direction: column; gap: 1.5rem; }
+.mission-pillar {
+  display: flex; align-items: flex-start; gap: 1rem;
+  padding: 1.25rem; border-radius: 16px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: all 0.3s;
+}
+.mission-pillar:hover {
+  background: rgba(233,30,140,0.1);
+  border-color: rgba(233,30,140,0.3);
+  transform: translateX(6px);
+}
+.pillar-icon {
+  width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.2rem;
+}
+.pillar-icon.pink { background: rgba(233,30,140,0.15); }
+.pillar-icon.blue { background: rgba(21,101,192,0.15); }
+.pillar-title { font-weight: 700; color: white; font-size: 0.95rem; margin-bottom: 0.2rem; }
+.pillar-desc { font-size: 0.82rem; color: rgba(255,255,255,0.5); line-height: 1.5; }
+
+/* ── WHO WE SERVE ── */
+#serve { background: var(--gray-light); }
+
+.serve-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem; margin-top: 3rem;
+}
+
+.serve-card {
+  background: white; border-radius: 20px;
+  padding: 2rem 1.5rem; text-align: center;
+  transition: all 0.3s; position: relative; overflow: hidden;
+  border: 1.5px solid transparent;
+}
+.serve-card::before {
+  content: ''; position: absolute;
+  top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--pink), var(--blue));
+  transform: scaleX(0); transform-origin: left;
+  transition: transform 0.3s;
+}
+.serve-card:hover::before { transform: scaleX(1); }
+.serve-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+  border-color: rgba(233,30,140,0.1);
+}
+.serve-icon {
+  font-size: 2.5rem; margin-bottom: 1rem;
+  display: block;
+  transition: transform 0.3s;
+}
+.serve-card:hover .serve-icon { transform: scale(1.15); }
+.serve-label {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem; font-weight: 700;
+  color: var(--dark); margin-bottom: 0.5rem;
+}
+.serve-desc { font-size: 0.82rem; color: var(--gray); line-height: 1.6; }
+
+/* ── PROGRAMMES ── */
+#programmes {}
+
+.programmes-header {
+  display: flex; justify-content: space-between;
+  align-items: flex-end; margin-bottom: 3rem; flex-wrap: wrap; gap: 1rem;
+}
+
+.programmes-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.prog-card {
+  border-radius: 24px; padding: 2.5rem;
+  position: relative; overflow: hidden;
+  transition: all 0.3s;
+}
+.prog-card:hover { transform: translateY(-5px); }
+.prog-card.pink-card {
+  background: linear-gradient(135deg, var(--pink-pale), white);
+  border: 1.5px solid rgba(233,30,140,0.15);
+}
+.prog-card.blue-card {
+  background: linear-gradient(135deg, var(--blue-pale), white);
+  border: 1.5px solid rgba(21,101,192,0.15);
+}
+.prog-card.dark-card {
+  background: var(--dark); color: white;
+}
+.prog-card.gradient-card {
+  background: linear-gradient(135deg, var(--pink), var(--blue));
+  color: white;
+}
+
+.prog-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem; font-weight: 900; opacity: 0.07;
+  position: absolute; top: 1rem; right: 1.5rem;
+  line-height: 1;
+}
+.prog-icon { font-size: 2rem; margin-bottom: 1rem; }
+.prog-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem; font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+.prog-card.pink-card .prog-title { color: var(--pink); }
+.prog-card.blue-card .prog-title { color: var(--blue); }
+.prog-card.dark-card .prog-title,
+.prog-card.gradient-card .prog-title { color: white; }
+
+.prog-desc { font-size: 0.88rem; line-height: 1.7; }
+.prog-card.pink-card .prog-desc,
+.prog-card.blue-card .prog-desc { color: var(--gray); }
+.prog-card.dark-card .prog-desc,
+.prog-card.gradient-card .prog-desc { color: rgba(255,255,255,0.75); }
+
+.prog-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+.prog-tag {
+  font-size: 0.72rem; font-weight: 600; padding: 0.3rem 0.75rem;
+  border-radius: 50px; letter-spacing: 0.03em;
+}
+.pink-card .prog-tag { background: rgba(233,30,140,0.1); color: var(--pink); }
+.blue-card .prog-tag { background: rgba(21,101,192,0.1); color: var(--blue); }
+.dark-card .prog-tag, .gradient-card .prog-tag {
+  background: rgba(255,255,255,0.15); color: white;
+}
+
+/* ── EVENTS ── */
+#events { background: var(--gray-light); }
+
+.events-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem; margin-top: 3rem;
+}
+
+.event-card {
+  background: white; border-radius: 20px; overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  transition: all 0.3s;
+}
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+.event-img {
+  height: 160px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 3rem; position: relative; overflow: hidden;
+}
+.event-img.e1 { background: linear-gradient(135deg, #FFD6F0, #FFA8DC); }
+.event-img.e2 { background: linear-gradient(135deg, #D6E8FF, #A8C8FF); }
+.event-img.e3 { background: linear-gradient(135deg, #FFD6F0, #D6E8FF); }
+
+.event-rebrand-note {
+  position: absolute; top: 0.75rem; right: 0.75rem;
+  background: rgba(255,255,255,0.9); border-radius: 8px;
+  padding: 0.25rem 0.6rem; font-size: 0.65rem;
+  font-weight: 600; color: var(--gray);
+}
+.event-body { padding: 1.5rem; }
+.event-meta {
+  display: flex; align-items: center; gap: 0.5rem;
+  font-size: 0.75rem; color: var(--pink); font-weight: 600;
+  margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.05em;
+}
+.event-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem; font-weight: 700; color: var(--dark);
+  margin-bottom: 0.5rem;
+}
+.event-desc { font-size: 0.8rem; color: var(--gray); line-height: 1.6; }
+
+.rebrand-notice {
+  margin-top: 2.5rem;
+  background: white; border-radius: 16px;
+  padding: 1.5rem 2rem;
+  border-left: 4px solid var(--pink);
+  display: flex; align-items: center; gap: 1rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+.rebrand-notice-icon { font-size: 1.5rem; flex-shrink: 0; }
+.rebrand-notice-text { font-size: 0.85rem; color: var(--gray); line-height: 1.6; }
+.rebrand-notice-text strong { color: var(--dark); }
+
+/* ── CEO SECTION ── */
+#ceo {
+  background: linear-gradient(135deg, var(--dark) 0%, #1a0a2e 100%);
+  position: relative; overflow: hidden;
+}
+#ceo::before {
+  content: '';
+  position: absolute; top: -200px; right: -200px;
+  width: 600px; height: 600px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(233,30,140,0.12), transparent);
+  pointer-events: none;
+}
+
+.ceo-grid {
+  display: grid; grid-template-columns: 1fr 1.4fr;
+  gap: 5rem; align-items: center;
+}
+
+.ceo-portrait-wrap {
+  position: relative;
+}
+.ceo-portrait {
+  width: 100%; aspect-ratio: 3/4; border-radius: 24px;
+  background: linear-gradient(135deg, rgba(233,30,140,0.15), rgba(21,101,192,0.15));
+  border: 2px solid rgba(233,30,140,0.2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 6rem; color: rgba(255,255,255,0.3);
+  position: relative; overflow: hidden;
+}
+.ceo-portrait::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0; height: 40%;
+  background: linear-gradient(to top, rgba(233,30,140,0.2), transparent);
+}
+.ceo-portrait-frame {
+  position: absolute; top: -16px; left: -16px; right: 16px; bottom: -16px;
+  border: 2px solid rgba(233,30,140,0.15); border-radius: 28px;
+  pointer-events: none;
+}
+.ceo-badge {
+  position: absolute; bottom: -16px; left: 50%; transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--pink), #C2185B);
+  color: white; border-radius: 50px; padding: 0.6rem 1.5rem;
+  font-size: 0.8rem; font-weight: 700; white-space: nowrap;
+  box-shadow: 0 8px 25px rgba(233,30,140,0.4);
+}
+
+.ceo-content {}
+#ceo .section-tag { background: rgba(233,30,140,0.15); color: var(--pink-light); }
+#ceo .section-title { color: white; margin-top: 0.5rem; }
+
+.ceo-name {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.2rem; color: var(--pink-light);
+  margin: 0.5rem 0 0.25rem;
+}
+.ceo-role {
+  font-size: 0.82rem; color: rgba(255,255,255,0.4);
+  font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.ceo-bio {
+  font-size: 0.95rem; color: rgba(255,255,255,0.65);
+  line-height: 1.8; margin-bottom: 2rem;
+}
+
+.ceo-values { display: flex; flex-direction: column; gap: 1rem; }
+.ceo-value {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1rem 1.25rem; border-radius: 12px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+}
+.ceo-value-icon {
+  font-size: 1.2rem; flex-shrink: 0;
+}
+.ceo-value-text { font-size: 0.85rem; color: rgba(255,255,255,0.65); }
+.ceo-value-text strong { color: white; }
+
+/* ── DONATE ── */
+#donate {
+  background: linear-gradient(135deg, var(--pink-pale) 0%, white 50%, var(--blue-pale) 100%);
+}
+
+.donate-header { text-align: center; margin-bottom: 3rem; }
+.donate-header .section-desc { margin: 0 auto; text-align: center; }
+
+.donate-grid {
+  display: grid; grid-template-columns: 1.2fr 1fr;
+  gap: 3rem; align-items: start;
+}
+
+.donate-form-card {
+  background: white; border-radius: 24px;
+  padding: 2.5rem;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+  border: 1.5px solid rgba(233,30,140,0.1);
+}
+.donate-form-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem; font-weight: 700; color: var(--dark);
+  margin-bottom: 0.25rem;
+}
+.donate-form-sub { font-size: 0.82rem; color: var(--gray); margin-bottom: 1.5rem; }
+
+.amount-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem; margin-bottom: 1rem;
+}
+.amount-btn {
+  padding: 0.75rem; border-radius: 12px; border: 2px solid #E5E7EB;
+  background: white; font-weight: 700; font-size: 0.9rem;
+  cursor: pointer; transition: all 0.2s; color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+}
+.amount-btn:hover, .amount-btn.active {
+  border-color: var(--pink); background: var(--pink-pale);
+  color: var(--pink);
+}
+.amount-btn.featured {
+  grid-column: span 1;
+  background: var(--pink); border-color: var(--pink);
+  color: white;
+}
+
+.donate-input {
+  width: 100%; padding: 0.85rem 1rem;
+  border: 2px solid #E5E7EB; border-radius: 12px;
+  font-family: 'DM Sans', sans-serif; font-size: 0.95rem;
+  color: var(--dark); margin-bottom: 1rem; outline: none;
+  transition: border-color 0.2s;
+}
+.donate-input:focus { border-color: var(--pink); }
+
+.payment-tabs {
+  display: flex; gap: 0; margin-bottom: 1.25rem;
+  background: var(--gray-light); border-radius: 12px; padding: 4px;
+}
+.payment-tab {
+  flex: 1; padding: 0.6rem; text-align: center;
+  font-size: 0.82rem; font-weight: 600; cursor: pointer;
+  border-radius: 8px; transition: all 0.2s; color: var(--gray);
+  border: none; background: none; font-family: 'DM Sans', sans-serif;
+}
+.payment-tab.active {
+  background: white; color: var(--pink);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.donate-submit {
+  width: 100%; padding: 1rem;
+  background: linear-gradient(135deg, var(--pink), #C2185B);
+  color: white; border: none; border-radius: 14px;
+  font-size: 1rem; font-weight: 700; cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.3s;
+  box-shadow: 0 6px 20px rgba(233,30,140,0.3);
+}
+.donate-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(233,30,140,0.4);
+}
+
+.donate-note {
+  text-align: center; font-size: 0.75rem; color: var(--gray);
+  margin-top: 0.75rem;
+}
+
+.donate-impact { }
+.impact-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem; font-weight: 700; color: var(--dark);
+  margin-bottom: 1.5rem;
+}
+.impact-list { display: flex; flex-direction: column; gap: 1rem; }
+.impact-row {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1.1rem; border-radius: 14px; background: white;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  border: 1.5px solid transparent;
+  transition: all 0.2s;
+}
+.impact-row:hover { border-color: rgba(233,30,140,0.15); transform: translateX(4px); }
+.impact-amount {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem; font-weight: 900; color: var(--pink);
+  min-width: 85px;
+}
+.impact-effect { font-size: 0.82rem; color: var(--gray); line-height: 1.4; }
+.impact-effect strong { color: var(--dark); font-size: 0.88rem; display: block; }
+
+/* ── CONTACT ── */
+#contact { background: var(--gray-light); }
+
+.contact-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 4rem; align-items: start; margin-top: 3rem;
+}
+
+.contact-info { }
+.contact-item {
+  display: flex; align-items: flex-start; gap: 1rem;
+  margin-bottom: 1.75rem;
+}
+.contact-icon {
+  width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
+  background: white; display: flex; align-items: center;
+  justify-content: center; font-size: 1.1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  border: 1.5px solid rgba(233,30,140,0.1);
+}
+.contact-label { font-size: 0.75rem; font-weight: 600; color: var(--pink); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.2rem; }
+.contact-value { font-size: 0.92rem; color: var(--dark); font-weight: 500; }
+
+.social-links { display: flex; gap: 0.75rem; margin-top: 2rem; }
+.social-link {
+  width: 40px; height: 40px; border-radius: 10px;
+  background: white; display: flex; align-items: center;
+  justify-content: center; text-decoration: none;
+  font-size: 1rem; font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  border: 1.5px solid rgba(233,30,140,0.1);
+  transition: all 0.2s; color: var(--dark);
+}
+.social-link:hover {
+  background: var(--pink); color: white;
+  transform: translateY(-2px);
+}
+
+.contact-form-card {
+  background: white; border-radius: 24px; padding: 2.5rem;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+}
+.form-label {
+  display: block; font-size: 0.8rem; font-weight: 600;
+  color: var(--dark); margin-bottom: 0.4rem;
+}
+.form-input, .form-textarea {
+  width: 100%; padding: 0.8rem 1rem;
+  border: 2px solid #E5E7EB; border-radius: 10px;
+  font-family: 'DM Sans', sans-serif; font-size: 0.9rem;
+  color: var(--dark); outline: none; margin-bottom: 1rem;
+  transition: border-color 0.2s;
+}
+.form-input:focus, .form-textarea:focus { border-color: var(--pink); }
+.form-textarea { height: 120px; resize: vertical; }
+.form-submit {
+  width: 100%; padding: 0.9rem;
+  background: linear-gradient(135deg, var(--blue), #0D47A1);
+  color: white; border: none; border-radius: 10px;
+  font-size: 0.95rem; font-weight: 600; cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: all 0.3s;
+}
+.form-submit:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(21,101,192,0.3); }
+
+/* ── COMING SOON BANNER ── */
+.coming-soon-banner {
+  background: linear-gradient(135deg, var(--blue), var(--pink));
+  color: white; text-align: center; padding: 4rem 4%;
+}
+.coming-soon-inner { max-width: 600px; margin: 0 auto; }
+.coming-soon-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem; font-weight: 900; margin-bottom: 0.75rem;
+}
+.coming-soon-desc { font-size: 0.95rem; opacity: 0.85; margin-bottom: 2rem; line-height: 1.7; }
+.email-form { display: flex; gap: 0.75rem; max-width: 440px; margin: 0 auto; }
+.email-input {
+  flex: 1; padding: 0.85rem 1.25rem; border-radius: 50px; border: none;
+  font-family: 'DM Sans', sans-serif; font-size: 0.9rem; outline: none;
+}
+.email-btn {
+  padding: 0.85rem 1.5rem; border-radius: 50px;
+  background: white; color: var(--pink); border: none;
+  font-weight: 700; font-size: 0.88rem; cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: transform 0.2s;
+  white-space: nowrap;
+}
+.email-btn:hover { transform: scale(1.03); }
+
+/* ── FOOTER ── */
+footer {
+  background: var(--dark); color: rgba(255,255,255,0.6);
+  padding: 3rem 4% 1.5rem;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; }
+.footer-top {
+  display: flex; justify-content: space-between;
+  align-items: flex-start; flex-wrap: wrap; gap: 2rem;
+  margin-bottom: 2rem; padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.footer-brand { max-width: 300px; }
+.footer-logo-row { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; }
+.footer-logo-circle {
+  width: 42px; height: 42px; border-radius: 50%;
+  border: 2px solid var(--pink); background: rgba(233,30,140,0.1);
+  display: flex; align-items: center; justify-content: center; font-size: 1.2rem;
+}
+.footer-org-name {
+  font-family: 'Playfair Display', serif;
+  color: white; font-weight: 700; font-size: 0.95rem;
+}
+.footer-brand-desc { font-size: 0.8rem; line-height: 1.7; }
+
+.footer-links-group { }
+.footer-links-title { color: white; font-weight: 600; font-size: 0.85rem; margin-bottom: 1rem; }
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.2s; }
+.footer-links a:hover { color: var(--pink-light); }
+
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 1rem; font-size: 0.75rem;
+}
+.footer-hashtags { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.footer-hashtag { color: var(--pink-light); font-weight: 600; }
+
+/* ── SCROLL REVEAL ── */
+.reveal {
+  opacity: 0; transform: translateY(40px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ── MOBILE NAV ── */
+.mobile-menu {
+  display: none; position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: white; z-index: 99;
+  flex-direction: column; align-items: center; justify-content: center;
+  gap: 2rem;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  font-size: 1.4rem; font-family: 'Playfair Display', serif;
+  font-weight: 700; color: var(--dark); text-decoration: none;
+  transition: color 0.2s;
+}
+.mobile-menu a:hover { color: var(--pink); }
+.mobile-close {
+  position: absolute; top: 1.5rem; right: 4%;
+  font-size: 1.5rem; cursor: pointer;
+  color: var(--dark); background: none; border: none;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .hero-content { grid-template-columns: 1fr; gap: 3rem; }
+  .hero-visual { max-width: 500px; margin: 0 auto; }
+  .mission-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .serve-grid { grid-template-columns: repeat(2, 1fr); }
+  .ceo-grid { grid-template-columns: 1fr; }
+  .ceo-portrait { max-width: 300px; margin: 0 auto; }
+  .donate-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .events-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .hero-stats { gap: 1.5rem; }
+  .serve-grid { grid-template-columns: 1fr 1fr; }
+  .programmes-grid { grid-template-columns: 1fr; }
+  .events-grid { grid-template-columns: 1fr; }
+  .email-form { flex-direction: column; }
+  .footer-top { flex-direction: column; }
+  section { padding: 4rem 4%; }
+  .hero-content { padding: 3rem 4%; }
+}
+
+@media (max-width: 480px) {
+  .serve-grid { grid-template-columns: 1fr; }
+  .hero-stats { flex-wrap: wrap; justify-content: center; }
+  .amount-grid { grid-template-columns: 1fr 1fr; }
+  .hero-float-badge-1, .hero-float-badge-2 { display: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-circle">🌹</div>
+    <div class="nav-logo-text">
+      <span class="nav-logo-name">The Rosa Haven Foundation</span>
+      <span class="nav-logo-tagline">Hope and Smiles</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="#mission">About</a>
+    <a href="#programmes">Programmes</a>
+    <a href="#serve">Who We Serve</a>
+    <a href="#events">Events</a>
+    <a href="#ceo">Leadership</a>
+    <a href="#contact">Contact</a>
+    <a href="#donate" class="nav-donate-btn">Donate Now</a>
+  </div>
+  <div class="hamburger" onclick="openMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="closeMenu()">✕</button>
+  <a href="#mission" onclick="closeMenu()">About</a>
+  <a href="#programmes" onclick="closeMenu()">Programmes</a>
+  <a href="#serve" onclick="closeMenu()">Who We Serve</a>
+  <a href="#events" onclick="closeMenu()">Events</a>
+  <a href="#ceo" onclick="closeMenu()">Leadership</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+  <a href="#donate" onclick="closeMenu()" style="color:var(--pink)">Donate Now</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-shapes">
+    <div class="hero-shape hero-shape-1"></div>
+    <div class="hero-shape hero-shape-2"></div>
+    <div class="hero-shape hero-shape-3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-text">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Community Based Organization · Kenya
+      </div>
+      <h1 class="hero-title">
+        <span class="accent-pink">Spreading Hope.</span><br>
+        Creating <span class="accent-blue">Smiles.</span><br>
+        Changing Lives.
+      </h1>
+      <p class="hero-sub">
+        We walk into orphanages, communities and streets — bringing education, basic needs, economic empowerment and mentorship to vulnerable children, widows, young mothers and youths across Kenya.
+      </p>
+      <div class="hero-ctas">
+        <a href="#donate" class="btn-primary">💝 Donate Today</a>
+        <a href="#mission" class="btn-secondary">Our Story →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-num">3+</div>
+          <div class="hero-stat-label">Events Held</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">4</div>
+          <div class="hero-stat-label">Programmes</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">∞</div>
+          <div class="hero-stat-label">Hope Given</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-float-badge hero-float-badge-1">
+        💌 100% of donations reach beneficiaries
+      </div>
+      <div class="hero-card-main">
+        <div class="hero-card-logo-area">
+          <div class="hero-logo-big">🌹</div>
+          <div class="hero-card-org">
+            <div class="hero-card-org-name">The Rosa Haven Foundation</div>
+            <div class="hero-card-org-sub">Spreading Hope. Creating Smiles. Changing Lives.</div>
+          </div>
+        </div>
+        <div class="hero-impact-grid">
+          <div class="hero-impact-item">
+            <div class="hero-impact-icon">👧</div>
+            <div class="hero-impact-bold">Children</div>
+            <div class="hero-impact-text">Orphans & vulnerable kids</div>
+          </div>
+          <div class="hero-impact-item">
+            <div class="hero-impact-icon">🤱</div>
+            <div class="hero-impact-bold">Mothers</div>
+            <div class="hero-impact-text">Young & single mothers</div>
+          </div>
+          <div class="hero-impact-item">
+            <div class="hero-impact-icon">👩</div>
+            <div class="hero-impact-bold">Widows</div>
+            <div class="hero-impact-text">Empowering bereaved women</div>
+          </div>
+          <div class="hero-impact-item">
+            <div class="hero-impact-icon">🌟</div>
+            <div class="hero-impact-bold">Youths</div>
+            <div class="hero-impact-text">Mentoring tomorrow's leaders</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-float-badge hero-float-badge-2">
+        🇰🇪 Based in Kenya · Serving Communities
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <span class="marquee-item"><span class="marquee-dot"></span>Vulnerable Children</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Widows Empowerment</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Young Mothers</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Youth Mentorship</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Education Support</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Basic Needs</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Economic Empowerment</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>#HopeAndSmiles</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>#TogetherWeBuild</span>
+    <!-- Duplicate for seamless loop -->
+    <span class="marquee-item"><span class="marquee-dot"></span>Vulnerable Children</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Widows Empowerment</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Young Mothers</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Youth Mentorship</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Education Support</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Basic Needs</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>Economic Empowerment</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>#HopeAndSmiles</span>
+    <span class="marquee-item"><span class="marquee-dot"></span>#TogetherWeBuild</span>
+  </div>
+</div>
+
+<!-- MISSION -->
+<section id="mission">
+  <div class="section-inner">
+    <div class="reveal">
+      <span class="section-tag">Our Purpose</span>
+      <h2 class="section-title">Why We <span class="pink">Exist</span></h2>
+      <p class="section-desc">Every child deserves a childhood. Every widow deserves dignity. Every young mother deserves support. Every youth deserves a future. We exist to make that possible — one community at a time.</p>
+    </div>
+    <div class="mission-grid reveal">
+      <div>
+        <div class="mission-quote">
+          We don't just donate — we show up, we sit with them, we walk with them through the hardest chapters of their lives.
+        </div>
+      </div>
+      <div class="mission-pillars">
+        <div class="mission-pillar">
+          <div class="pillar-icon pink">🎯</div>
+          <div>
+            <div class="pillar-title">Our Vision</div>
+            <div class="pillar-desc">A Kenya where no child sleeps hungry, no widow is forgotten, and every youth has a mentor guiding their path.</div>
+          </div>
+        </div>
+        <div class="mission-pillar">
+          <div class="pillar-icon blue">💡</div>
+          <div>
+            <div class="pillar-title">Our Mission</div>
+            <div class="pillar-desc">To provide holistic community-based support through education, basic needs, economic empowerment and mentorship to Kenya's most vulnerable.</div>
+          </div>
+        </div>
+        <div class="mission-pillar">
+          <div class="pillar-icon pink">❤️</div>
+          <div>
+            <div class="pillar-title">Our Values</div>
+            <div class="pillar-desc">Compassion. Transparency. Community. Dignity. Accountability. Every shilling donated is a shilling that reaches the people who need it.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO WE SERVE -->
+<section id="serve">
+  <div class="section-inner">
+    <div class="reveal" style="text-align:center; margin-bottom:1rem;">
+      <span class="section-tag">Beneficiaries</span>
+      <h2 class="section-title">Who We <span class="pink">Serve</span></h2>
+      <p class="section-desc" style="margin:0 auto; text-align:center;">Four groups. One heart. We meet them where they are and walk with them toward something better.</p>
+    </div>
+    <div class="serve-grid">
+      <div class="serve-card reveal">
+        <span class="serve-icon">👧</span>
+        <div class="serve-label">Vulnerable Children</div>
+        <div class="serve-desc">Orphans, street children and kids in difficult circumstances who deserve protection, love and opportunity.</div>
+      </div>
+      <div class="serve-card reveal">
+        <span class="serve-icon">👩‍🦳</span>
+        <div class="serve-label">Widows</div>
+        <div class="serve-desc">Women who have lost their spouses and face isolation, poverty and stigma — we restore their dignity and independence.</div>
+      </div>
+      <div class="serve-card reveal">
+        <span class="serve-icon">🤱</span>
+        <div class="serve-label">Young Mothers</div>
+        <div class="serve-desc">Single and young mothers navigating parenthood alone. We provide support, skills training and community.</div>
+      </div>
+      <div class="serve-card reveal">
+        <span class="serve-icon">⚡</span>
+        <div class="serve-label">Youths</div>
+        <div class="serve-desc">Young men and women at the crossroads of life. We mentor, equip and connect them to opportunities.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMMES -->
+<section id="programmes">
+  <div class="section-inner">
+    <div class="programmes-header reveal">
+      <div>
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Our <span class="blue">Programmes</span></h2>
+      </div>
+      <p class="section-desc">Four core pillars. Each designed to address a real, urgent need in our communities.</p>
+    </div>
+    <div class="programmes-grid">
+      <div class="prog-card pink-card reveal">
+        <div class="prog-number">01</div>
+        <div class="prog-icon">📚</div>
+        <div class="prog-title">Educational Support</div>
+        <div class="prog-desc">We fund school fees, provide scholastic materials, and connect children with learning opportunities — because education is the most powerful tool we can give a child.</div>
+        <div class="prog-tags">
+          <span class="prog-tag">School Fees</span>
+          <span class="prog-tag">Books & Uniforms</span>
+          <span class="prog-tag">Scholarships</span>
+        </div>
+      </div>
+      <div class="prog-card blue-card reveal">
+        <div class="prog-number">02</div>
+        <div class="prog-icon">🧺</div>
+        <div class="prog-title">Basic Needs Provision</div>
+        <div class="prog-desc">Food, clothing, hygiene products and medical support. We visit orphanages and communities directly — hand to hand, heart to heart. No middlemen, no delays.</div>
+        <div class="prog-tags">
+          <span class="prog-tag">Food Packages</span>
+          <span class="prog-tag">Clothing</span>
+          <span class="prog-tag">Healthcare</span>
+        </div>
+      </div>
+      <div class="prog-card dark-card reveal">
+        <div class="prog-number">03</div>
+        <div class="prog-icon">💼</div>
+        <div class="prog-title">Economic Empowerment</div>
+        <div class="prog-desc">Skills training, micro-enterprise support and income-generating projects for widows and young mothers — so they become providers, not just recipients.</div>
+        <div class="prog-tags">
+          <span class="prog-tag">Skills Training</span>
+          <span class="prog-tag">Small Business</span>
+          <span class="prog-tag">Financial Literacy</span>
+        </div>
+      </div>
+      <div class="prog-card gradient-card reveal">
+        <div class="prog-number">04</div>
+        <div class="prog-icon">🌱</div>
+        <div class="prog-title">Mentorship Programmes</div>
+        <div class="prog-desc">Life skills, career guidance and personal development for youths. We connect them with mentors who have walked the path and can light the way forward.</div>
+        <div class="prog-tags">
+          <span class="prog-tag">Life Skills</span>
+          <span class="prog-tag">Career Guidance</span>
+          <span class="prog-tag">Leadership</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section id="events">
+  <div class="section-inner">
+    <div class="reveal" style="text-align:center;">
+      <span class="section-tag">Our Journey</span>
+      <h2 class="section-title">Events & <span class="pink">Impact</span></h2>
+      <p class="section-desc" style="margin:0 auto; text-align:center;">Three events. Three moments of showing up for people who needed it most. More coming January 2027.</p>
+    </div>
+    <div class="events-grid">
+      <div class="event-card reveal">
+        <div class="event-img e1">
+          🎁
+          <div class="event-rebrand-note">Previously branded</div>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">📅 Event 01</div>
+          <div class="event-title">Orphanage Outreach & Donation Drive</div>
+          <div class="event-desc">We visited a local orphanage, delivering food packages, clothing and spending time with the children — reminding them they are loved.</div>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-img e2">
+          🎓
+          <div class="event-rebrand-note">Previously branded</div>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">📅 Event 02</div>
+          <div class="event-title">Street Children Support Campaign</div>
+          <div class="event-desc">Basic needs distribution for street children in the community — meals, hygiene kits and words of encouragement for every child we met.</div>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-img e3">
+          💝
+          <div class="event-rebrand-note">Previously branded</div>
+        </div>
+        <div class="event-body">
+          <div class="event-meta">📅 Event 03</div>
+          <div class="event-title">Community Mothers Celebration</div>
+          <div class="event-desc">Honoring widows and young mothers in our community — recognition, resources and connection. Because every mother deserves to be seen.</div>
+        </div>
+      </div>
+    </div>
+    <div class="rebrand-notice reveal">
+      <div class="rebrand-notice-icon">ℹ️</div>
+      <div class="rebrand-notice-text">
+        <strong>A note on our rebrand:</strong> The Rosa Haven Foundation recently updated its name and visual identity to better reflect our expanded mission and growing community. Our past events were conducted under our previous brand name. The heart, the people, and the work remain exactly the same. Our next chapter begins <strong>January 2027</strong>.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CEO -->
+<section id="ceo">
+  <div class="section-inner">
+    <div class="ceo-grid">
+      <div class="ceo-portrait-wrap reveal">
+        <div class="ceo-portrait-frame"></div>
+        <div class="ceo-portrait">👩🏾‍💼</div>
+        <div class="ceo-badge">✨ Founder & CEO</div>
+      </div>
+      <div class="ceo-content reveal">
+        <span class="section-tag">Leadership</span>
+        <h2 class="section-title" style="color:white;">A Woman With a <span style="color:var(--pink);">Mission</span></h2>
+        <div class="ceo-name">Our Founder</div>
+        <div class="ceo-role">Chief Executive Officer · The Rosa Haven Foundation</div>
+        <p class="ceo-bio">
+          Born from a deep conviction that every person — regardless of circumstance — deserves dignity, opportunity and community, our founder established The Rosa Haven Foundation to be the bridge between those with the ability to give and those with the greatest need. Her leadership is defined not by titles, but by showing up — in orphanages, in streets, in community halls — doing the work herself.
+        </p>
+        <div class="ceo-values">
+          <div class="ceo-value">
+            <div class="ceo-value-icon">💪</div>
+            <div class="ceo-value-text"><strong>Led by a woman, built for community.</strong> Female leadership at the heart of everything we do.</div>
+          </div>
+          <div class="ceo-value">
+            <div class="ceo-value-icon">🎯</div>
+            <div class="ceo-value-text"><strong>Hands-on, not hands-off.</strong> Our CEO is in the field, not just the boardroom.</div>
+          </div>
+          <div class="ceo-value">
+            <div class="ceo-value-icon">🌍</div>
+            <div class="ceo-value-text"><strong>Locally rooted, globally connected.</strong> Kenya-based with international donor relationships.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DONATE -->
+<section id="donate">
+  <div class="section-inner">
+    <div class="donate-header reveal">
+      <span class="section-tag">Give Today</span>
+      <h2 class="section-title">Your Gift <span class="pink">Changes Lives</span></h2>
+      <p class="section-desc">No amount is too small. Every donation goes directly to our beneficiaries — children, widows, young mothers and youths in Kenya.</p>
+    </div>
+    <div class="donate-grid">
+      <div class="donate-form-card reveal">
+        <div class="donate-form-title">Make a Donation</div>
+        <div class="donate-form-sub">No account needed. Donate as a guest in seconds.</div>
+        <div class="amount-grid">
+          <button class="amount-btn" onclick="setAmount(500)">KES 500</button>
+          <button class="amount-btn featured active" onclick="setAmount(1000)">KES 1,000</button>
+          <button class="amount-btn" onclick="setAmount(2500)">KES 2,500</button>
+          <button class="amount-btn" onclick="setAmount(5000)">KES 5,000</button>
+          <button class="amount-btn" onclick="setAmount(10000)">KES 10,000</button>
+          <button class="amount-btn" onclick="focusCustom()">Custom</button>
+        </div>
+        <input type="number" class="donate-input" id="customAmount" placeholder="Or enter custom amount (KES)" />
+        <div class="payment-tabs">
+          <button class="payment-tab active" onclick="setTab(this,'mpesa')">📱 M-Pesa</button>
+          <button class="payment-tab" onclick="setTab(this,'card')">💳 Card (USD)</button>
+          <button class="payment-tab" onclick="setTab(this,'paypal')">🌐 PayPal</button>
+        </div>
+        <div id="mpesa-info" style="background:var(--pink-pale);border-radius:10px;padding:1rem;margin-bottom:1rem;font-size:0.82rem;color:var(--gray);line-height:1.6;">
+          📱 <strong style="color:var(--dark);">M-Pesa:</strong> You'll receive an STK push to complete your donation. The full system launches January 2027 — for now contact us via WhatsApp to donate via M-Pesa.
+        </div>
+        <button class="donate-submit" onclick="handleDonate()">
+          💝 Donate Now — Make a Difference
+        </button>
+        <div class="donate-note">🔒 Secure · 100% goes to beneficiaries · Receipt sent to your email</div>
+      </div>
+      <div class="donate-impact reveal">
+        <div class="impact-title">Your Money, Their Reality</div>
+        <div class="impact-list">
+          <div class="impact-row">
+            <div class="impact-amount">KES 500</div>
+            <div class="impact-effect">
+              <strong>Feeds a child for a week</strong>
+              Nutritious meals for 7 days for one vulnerable child
+            </div>
+          </div>
+          <div class="impact-row">
+            <div class="impact-amount">KES 1,000</div>
+            <div class="impact-effect">
+              <strong>School supplies for one child</strong>
+              Books, pens and a school bag to start the term right
+            </div>
+          </div>
+          <div class="impact-row">
+            <div class="impact-amount">KES 2,500</div>
+            <div class="impact-effect">
+              <strong>A widow's monthly grocery basket</strong>
+              Basic food essentials for an entire month
+            </div>
+          </div>
+          <div class="impact-row">
+            <div class="impact-amount">KES 5,000</div>
+            <div class="impact-effect">
+              <strong>Skills training for a young mother</strong>
+              One vocational training session to build independence
+            </div>
+          </div>
+          <div class="impact-row">
+            <div class="impact-amount">KES 10,000</div>
+            <div class="impact-effect">
+              <strong>Sponsor a child's full term</strong>
+              School fees, meals and materials for one school term
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="reveal">
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Contact <span class="pink">Us</span></h2>
+      <p class="section-desc">Want to partner, volunteer, or learn more? We'd love to hear from you.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-value">Kenya, East Africa</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">info@rosahavenfoundation.org</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📱</div>
+          <div>
+            <div class="contact-label">WhatsApp / Phone</div>
+            <div class="contact-value">Available on request</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🌐</div>
+          <div>
+            <div class="contact-label">Full Website</div>
+            <div class="contact-value">Launching January 2027</div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a class="social-link" href="#" title="Facebook">f</a>
+          <a class="social-link" href="#" title="Instagram">📸</a>
+          <a class="social-link" href="#" title="Twitter/X">𝕏</a>
+          <a class="social-link" href="#" title="TikTok">🎵</a>
+        </div>
+      </div>
+      <div class="contact-form-card reveal">
+        <label class="form-label">Full Name</label>
+        <input type="text" class="form-input" placeholder="Your name"/>
+        <label class="form-label">Email Address</label>
+        <input type="email" class="form-input" placeholder="your@email.com"/>
+        <label class="form-label">Message</label>
+        <textarea class="form-textarea" placeholder="How would you like to get involved?"></textarea>
+        <button class="form-submit">Send Message →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMING SOON BANNER -->
+<div class="coming-soon-banner">
+  <div class="coming-soon-inner">
+    <div class="coming-soon-title">🚀 Full Website Coming January 2027</div>
+    <div class="coming-soon-desc">
+      Our complete platform — with M-Pesa donations, Stripe international payments, event gallery, impact dashboard and full programme details — launches alongside our first event of the new year.
+    </div>
+    <div class="email-form">
+      <input type="email" class="email-input" placeholder="Enter your email for updates"/>
+      <button class="email-btn" onclick="subscribeEmail()">Stay Updated</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <div class="footer-logo-circle">🌹</div>
+          <div class="footer-org-name">The Rosa Haven Foundation</div>
+        </div>
+        <div class="footer-brand-desc">
+          Spreading Hope. Creating Smiles. Changing Lives. A community-based organization serving vulnerable children, widows, young mothers and youths across Kenya.
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <div class="footer-links-title">Organisation</div>
+        <ul class="footer-links">
+          <li><a href="#mission">About Us</a></li>
+          <li><a href="#ceo">Leadership</a></li>
+          <li><a href="#programmes">Programmes</a></li>
+          <li><a href="#events">Events</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <div class="footer-links-title">Get Involved</div>
+        <ul class="footer-links">
+          <li><a href="#donate">Donate</a></li>
+          <li><a href="#contact">Volunteer</a></li>
+          <li><a href="#contact">Partner With Us</a></li>
+          <li><a href="#contact">Corporate Giving</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <div class="footer-links-title">Follow Us</div>
+        <ul class="footer-links">
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Twitter / X</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 The Rosa Haven Foundation. All rights reserved. Kenya CBO.</div>
+      <div class="footer-hashtags">
+        <span class="footer-hashtag">#HopeAndSmiles</span>
+        <span class="footer-hashtag">#MothersDayKE</span>
+        <span class="footer-hashtag">#TogetherWeBuild</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Scroll reveal
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 80);
+    }
+  });
+}, { threshold: 0.1 });
+reveals.forEach(el => observer.observe(el));
+
+// Nav scroll effect
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('navbar');
+  nav.style.boxShadow = window.scrollY > 50
+    ? '0 4px 30px rgba(0,0,0,0.1)'
+    : '0 2px 20px rgba(0,0,0,0.06)';
+});
+
+// Mobile menu
+function openMenu() { document.getElementById('mobileMenu').classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeMenu() { document.getElementById('mobileMenu').classList.remove('open'); document.body.style.overflow = ''; }
+
+// Donation amounts
+let selectedAmount = 1000;
+function setAmount(val) {
+  selectedAmount = val;
+  document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('active'));
+  event.target.classList.add('active');
+  document.getElementById('customAmount').value = '';
+}
+function focusCustom() {
+  document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('customAmount').focus();
+}
+
+// Payment tabs
+function setTab(el, type) {
+  document.querySelectorAll('.payment-tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+  const info = document.getElementById('mpesa-info');
+  if (type === 'mpesa') {
+    info.innerHTML = '📱 <strong style="color:var(--dark);">M-Pesa:</strong> You\'ll receive an STK push to complete your donation. The full system launches January 2027 — for now contact us via WhatsApp to donate via M-Pesa.';
+    info.style.background = 'var(--pink-pale)';
+  } else if (type === 'card') {
+    info.innerHTML = '💳 <strong style="color:var(--dark);">Card Payment (USD):</strong> Stripe integration launching January 2027. For international donations, please contact us directly and we\'ll guide you.';
+    info.style.background = 'var(--blue-pale)';
+  } else {
+    info.innerHTML = '🌐 <strong style="color:var(--dark);">PayPal:</strong> International donors can reach us directly for PayPal giving instructions while our full system is under development.';
+    info.style.background = '#FFF8E1';
+  }
+}
+
+// Donate handler
+function handleDonate() {
+  const custom = document.getElementById('customAmount').value;
+  const amount = custom || selectedAmount;
+  alert(`Thank you for your generous heart! 💝\n\nAmount: KES ${amount}\n\nOur full donation system launches January 2027.\n\nFor now, please contact us via WhatsApp or email to complete your donation. Every shilling matters!`);
+}
+
+// Email subscribe
+function subscribeEmail() {
+  const input = document.querySelector('.email-input');
+  if (input.value && input.value.includes('@')) {
+    alert(`Thank you! 🌹\n\n${input.value} has been added to our updates list.\n\nWe'll notify you when the full website and January 2027 event launches!`);
+    input.value = '';
+  } else {
+    alert('Please enter a valid email address.');
+  }
+}
+</script>
+</body>
+</html>
